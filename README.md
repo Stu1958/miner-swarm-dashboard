@@ -33,10 +33,10 @@ This firmware is provided free of charge. If this is useful, consider supporting
 
 | Target Hardware | App Name Requirement | Example |
 | :--- | :--- | :--- |
-| **Avalon Nano 3S** | Name must contain `NANO` and `3S` | `N3S_RIG` |
-| **Avalon Nano 3** | Name must contain `NANO` and `3` | `N3_MAIN` |
-| **N-Series (NX/NQ)** | Name must START with `NX` or `NQ` | `NX6_01` |
-| **Standard Bitaxe** | Any other standard name | `Baxe_01` |
+| **Avalon Nano 3S** | Name must contain `NANO` and `3S` | `Nano3S` |
+| **Avalon Nano 3** | Name must contain `NANO` and `3` | `Nano3` |
+| **N-Series (NX/NQ)** | Name must START with `NX` or `NQ` | `NXrig3` |
+| **Standard Bitaxe** | Any other standard name | `Gamma601` |
 
 ---
 
